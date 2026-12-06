@@ -1,0 +1,390 @@
+{
+ "quelle": "FL_5G1920757A__6430_S(1).frf",
+ "sha256_quelle": "3885a79344f4da47a4b9f47fb58c48d7e653944bacbaf8b4b809637e9b199962",
+ "teilenummer": "5G1920757A",
+ "container": "frf-xor",
+ "inhalt": [
+  {
+   "datei": "FL_5G1920757A__6430_S.odx",
+   "bytes": 29290629,
+   "sha256": "0b1fb122b44edc58ca5925ff69c76931de16d075381cc3a1640004246a004954",
+   "odx": {
+    "bloecke": [
+     {
+      "datablock": "DB_0DRIVER",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_0DRIVER",
+      "start": "0000FF00",
+      "groesse_unkomprimiert": "16"
+     },
+     {
+      "datablock": "DB_1DRIVER",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_1DRIVER",
+      "start": "0000FF01",
+      "groesse_unkomprimiert": "12080"
+     },
+     {
+      "datablock": "DB_2DRIVER",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_2DRIVER",
+      "start": "0000FF01",
+      "groesse_unkomprimiert": "12080"
+     },
+     {
+      "datablock": "DB_3DRIVER",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_3DRIVER",
+      "start": "0000FF01",
+      "groesse_unkomprimiert": "12080"
+     },
+     {
+      "datablock": "DB_4DRIVER",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_4DRIVER",
+      "start": "0000FF02",
+      "groesse_unkomprimiert": "256"
+     },
+     {
+      "datablock": "DB_0ERASEDATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_0ERASEDATA",
+      "start": "00000000",
+      "groesse_unkomprimiert": "1"
+     },
+     {
+      "datablock": "DB_0DATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_0DATA",
+      "start": "00000000",
+      "groesse_unkomprimiert": "81920"
+     },
+     {
+      "datablock": "DB_5DRIVER",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_5DRIVER",
+      "start": "0000FF00",
+      "groesse_unkomprimiert": "16"
+     },
+     {
+      "datablock": "DB_6DRIVER",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_6DRIVER",
+      "start": "0000FF01",
+      "groesse_unkomprimiert": "12080"
+     },
+     {
+      "datablock": "DB_1ERASEDATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_1ERASEDATA",
+      "start": "00000001",
+      "groesse_unkomprimiert": "1"
+     },
+     {
+      "datablock": "DB_1DATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_1DATA",
+      "start": "00000001",
+      "groesse_unkomprimiert": "180192"
+     },
+     {
+      "datablock": "DB_2ERASEDATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_2ERASEDATA",
+      "start": "00000002",
+      "groesse_unkomprimiert": "1"
+     },
+     {
+      "datablock": "DB_2DATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_2DATA",
+      "start": "00000002",
+      "groesse_unkomprimiert": "16777216"
+     },
+     {
+      "datablock": "DB_3ERASEDATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_3ERASEDATA",
+      "start": "00000003",
+      "groesse_unkomprimiert": "1"
+     },
+     {
+      "datablock": "DB_3DATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_3DATA",
+      "start": "00000003",
+      "groesse_unkomprimiert": "2744320"
+     },
+     {
+      "datablock": "DB_4ERASEDATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_4ERASEDATA",
+      "start": "00000004",
+      "groesse_unkomprimiert": "1"
+     },
+     {
+      "datablock": "DB_4DATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_4DATA",
+      "start": "00000004",
+      "groesse_unkomprimiert": "16384"
+     },
+     {
+      "datablock": "DB_5ERASEDATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_5ERASEDATA",
+      "start": "00000005",
+      "groesse_unkomprimiert": "1"
+     },
+     {
+      "datablock": "DB_5DATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_5DATA",
+      "start": "00000005",
+      "groesse_unkomprimiert": "122880"
+     },
+     {
+      "datablock": "DB_6ERASEDATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_6ERASEDATA",
+      "start": "00000006",
+      "groesse_unkomprimiert": "1"
+     },
+     {
+      "datablock": "DB_6DATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_6DATA",
+      "start": "00000006",
+      "groesse_unkomprimiert": "1572864"
+     },
+     {
+      "datablock": "DB_7ERASEDATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_7ERASEDATA",
+      "start": "00000007",
+      "groesse_unkomprimiert": "1"
+     },
+     {
+      "datablock": "DB_7DATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_7DATA",
+      "start": "00000007",
+      "groesse_unkomprimiert": "13107200"
+     },
+     {
+      "datablock": "DB_8ERASEDATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_8ERASEDATA",
+      "start": "00000008",
+      "groesse_unkomprimiert": "1"
+     },
+     {
+      "datablock": "DB_8DATA",
+      "flashdata": "EMEM_5G1920757A6430_S.FD_8DATA",
+      "start": "00000008",
+      "groesse_unkomprimiert": "2097152"
+     }
+    ],
+    "idents": [],
+    "sessions": [
+     {
+      "id": "EMEM_5G1920757A6430_S.SES_5G1920757A6430_S",
+      "short": "SES_5G1920757A6430_S",
+      "idents": [
+       {
+        "name": "EI_VWSparePartNumbe",
+        "werte": [
+         "5G1920757A",
+         "5G1920757A",
+         "5G1920757A",
+         "5G1920757A",
+         "5G1920757A",
+         "5G1920757A",
+         "5G1920757A",
+         "5G1920757A",
+         "5G1920757A"
+        ]
+       },
+       {
+        "name": "EI_VWAppliSoftwVersiNumbe",
+        "werte": [
+         "6430",
+         "6420",
+         "6410",
+         "6400",
+         "6300",
+         "6200",
+         "F150",
+         "F100",
+         "F050"
+        ]
+       }
+      ]
+     }
+    ],
+    "flashdata": [
+     {
+      "name": "FD_0DRIVER",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_0DRIVER.bin",
+      "bytes": 16,
+      "sha256": "be45cb2605bf36bebde684841a28f0fd43c69850a3dce5fedba69928ee3a8991"
+     },
+     {
+      "name": "FD_1DRIVER",
+      "methode": "01",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode 01, kein bekanntes Verfahren)",
+      "sha256_roh": "106b777c3b1d6e4bb77725b3663c55c5dde68b78bb70214af41542e693ddaed8",
+      "bytes_roh": 12080
+     },
+     {
+      "name": "FD_2DRIVER",
+      "methode": "01",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode 01, kein bekanntes Verfahren)",
+      "sha256_roh": "8cba501f0525cf64928a1a248a3c13e53d8e82549921c0bc23d2a213fb00033d",
+      "bytes_roh": 12080
+     },
+     {
+      "name": "FD_3DRIVER",
+      "methode": "01",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode 01, kein bekanntes Verfahren)",
+      "sha256_roh": "043b42887ac14de11763f69dc84a5fa09eacb0ebe7912b869a15138783f38b26",
+      "bytes_roh": 12080
+     },
+     {
+      "name": "FD_4DRIVER",
+      "methode": "01",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode 01, kein bekanntes Verfahren)",
+      "sha256_roh": "83a3e1427f13d092ae5595fea2d4a16c341cba84f3ab2cade7f8a36bc936f760",
+      "bytes_roh": 256
+     },
+     {
+      "name": "FD_0ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_0DATA",
+      "methode": "11",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode 11, kein bekanntes Verfahren)",
+      "sha256_roh": "c6bfa3de975b2e3668d797756f96c4e3202784f435afd6714b9b341e1b47a074",
+      "bytes_roh": 74448
+     },
+     {
+      "name": "FD_5DRIVER",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_5DRIVER.bin",
+      "bytes": 16,
+      "sha256": "be45cb2605bf36bebde684841a28f0fd43c69850a3dce5fedba69928ee3a8991"
+     },
+     {
+      "name": "FD_6DRIVER",
+      "methode": "01",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode 01, kein bekanntes Verfahren)",
+      "sha256_roh": "106b777c3b1d6e4bb77725b3663c55c5dde68b78bb70214af41542e693ddaed8",
+      "bytes_roh": 12080
+     },
+     {
+      "name": "FD_1ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_1DATA",
+      "methode": "11",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode 11, kein bekanntes Verfahren)",
+      "sha256_roh": "4eb4e4804a729ed3c791da2d86b8c0a0a78579716c847d3471005bf8c6974fb3",
+      "bytes_roh": 176944
+     },
+     {
+      "name": "FD_2ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_2DATA",
+      "methode": "11",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode 11, kein bekanntes Verfahren)",
+      "sha256_roh": "92136ea057842a0b91f7014b1647c970d9dfe163693c505c02c984f881198c6f",
+      "bytes_roh": 7600
+     },
+     {
+      "name": "FD_3ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_3DATA",
+      "methode": "11",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode 11, kein bekanntes Verfahren)",
+      "sha256_roh": "0a2ea18a53b5414212c98e7aa1e47d4fbba08c156fd1ccd0200e9c2bb24e58ba",
+      "bytes_roh": 2728704
+     },
+     {
+      "name": "FD_4ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_4DATA",
+      "methode": "11",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode 11, kein bekanntes Verfahren)",
+      "sha256_roh": "1f2888f3485f1b2168d7d6ec658715b49a5a93aca961f77935977aaf192ef20b",
+      "bytes_roh": 12608
+     },
+     {
+      "name": "FD_5ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_5DATA",
+      "methode": "11",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode 11, kein bekanntes Verfahren)",
+      "sha256_roh": "73808e1529ea6ba966dd7967d6f08519e6e18d72f0f3223ed73a8b3a3942f63d",
+      "bytes_roh": 114656
+     },
+     {
+      "name": "FD_6ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_6DATA",
+      "methode": "11",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode 11, kein bekanntes Verfahren)",
+      "sha256_roh": "8e2cbc99a709af22ad2162573127287a80848ad5b651b0a154a911bc4bbe59cb",
+      "bytes_roh": 981088
+     },
+     {
+      "name": "FD_7ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_7DATA",
+      "methode": "11",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode 11, kein bekanntes Verfahren)",
+      "sha256_roh": "948c9300fbd3f4e9bebe6bac43a0c82fc6ccb4235b9d2a5d8458b0926ebacc3d",
+      "bytes_roh": 9223392
+     },
+     {
+      "name": "FD_8ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_8DATA",
+      "methode": "11",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode 11, kein bekanntes Verfahren)",
+      "sha256_roh": "cc8ced66dea04fc3633018e276ddcc287599aba1da6f2d953ca44b42ab085850",
+      "bytes_roh": 1251968
+     }
+    ]
+   }
+  }
+ ]
+}

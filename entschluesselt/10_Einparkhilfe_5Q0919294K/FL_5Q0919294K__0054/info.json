@@ -1,0 +1,161 @@
+{
+ "quelle": "FL_5Q0919294K__0054 (1).frf",
+ "sha256_quelle": "5b14c4d7db51f1969ea3bdf5021d137f1aa9d9bac493b5a7e6c65bc680da682b",
+ "teilenummer": "5Q0919294K",
+ "container": "frf-xor",
+ "inhalt": [
+  {
+   "datei": "FL_5Q0919294K__0054.odx",
+   "bytes": 752638,
+   "sha256": "374c6e0cc2f2e3a224ad5e33e333cea23ffcebf4ba9501e19b76855886cc524c",
+   "odx": {
+    "bloecke": [
+     {
+      "datablock": "DB_0DRIVE",
+      "flashdata": "EMEM_5Q0919294K0054.FD_0DRIVE",
+      "start": "30",
+      "groesse_unkomprimiert": "1104"
+     },
+     {
+      "datablock": "DB_1ERASEDATA",
+      "flashdata": "EMEM_5Q0919294K0054.FD_1ERASEDATA",
+      "start": "00",
+      "groesse_unkomprimiert": "131072"
+     },
+     {
+      "datablock": "DB_1DATA",
+      "flashdata": "EMEM_5Q0919294K0054.FD_1DATA",
+      "start": "00",
+      "groesse_unkomprimiert": "131072"
+     },
+     {
+      "datablock": "DB_2ERASEDATA",
+      "flashdata": "EMEM_5Q0919294K0054.FD_2ERASEDATA",
+      "start": "01",
+      "groesse_unkomprimiert": "229376"
+     },
+     {
+      "datablock": "DB_2DATA",
+      "flashdata": "EMEM_5Q0919294K0054.FD_2DATA",
+      "start": "01",
+      "groesse_unkomprimiert": "229376"
+     },
+     {
+      "datablock": "DB_3ERASEDATA",
+      "flashdata": "EMEM_5Q0919294K0054.FD_3ERASEDATA",
+      "start": "02",
+      "groesse_unkomprimiert": "1024"
+     },
+     {
+      "datablock": "DB_3DATA",
+      "flashdata": "EMEM_5Q0919294K0054.FD_3DATA",
+      "start": "02",
+      "groesse_unkomprimiert": "1024"
+     },
+     {
+      "datablock": "DB_4ERASEDATA",
+      "flashdata": "EMEM_5Q0919294K0054.FD_4ERASEDATA",
+      "start": "03",
+      "groesse_unkomprimiert": "6144"
+     },
+     {
+      "datablock": "DB_4DATA",
+      "flashdata": "EMEM_5Q0919294K0054.FD_4DATA",
+      "start": "03",
+      "groesse_unkomprimiert": "6144"
+     }
+    ],
+    "idents": [],
+    "sessions": [
+     {
+      "id": "EMEM_5Q0919294K0054.SES_5Q0919294K0054",
+      "short": "SES_5Q0919294K0054",
+      "idents": [
+       {
+        "name": "EI_VWECUHardwVersiNumbe",
+        "werte": [
+         "H01",
+         "001",
+         "H02",
+         "002",
+         "H03"
+        ]
+       }
+      ]
+     }
+    ],
+    "flashdata": [
+     {
+      "name": "FD_0DRIVE",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_0DRIVE.bin",
+      "bytes": 1104,
+      "sha256": "7a775c95dfc513c39950a8414a4c81a858903a08d377f2a4292094f2490a9369"
+     },
+     {
+      "name": "FD_1ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_1DATA",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_1DATA.bin",
+      "bytes": 131072,
+      "sha256": "5cd11d5fa9e83d87a12426dd7ec8ecdd956ffe08b685b9e034b029e804cbc7c2"
+     },
+     {
+      "name": "FD_2ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_2DATA",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_2DATA.bin",
+      "bytes": 229376,
+      "sha256": "2f5025bb270c408d704e646f6efd2c9049666949425c9a99bdafcd6d4921815c"
+     },
+     {
+      "name": "FD_3ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_3DATA",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_3DATA.bin",
+      "bytes": 1024,
+      "sha256": "77c673f5b61d3b27f77f5c79253b18a882211367f1a812d48bf04cb066705fde"
+     },
+     {
+      "name": "FD_4ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_4DATA",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_4DATA.bin",
+      "bytes": 6144,
+      "sha256": "e4e9e98ad128d5f395a88080ca7e04724adbf7ec4fab028928c73cc474afa09e"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "quelle": "FL_3Q0909144JH1_5063(2).frf",
+ "sha256_quelle": "de17abd0dc9b73ac7df9d11f77d4d82e45e96a8714c1194ac994510770dc6e38",
+ "teilenummer": "3Q0909144JH1",
+ "container": "frf-xor",
+ "inhalt": [
+  {
+   "datei": "FL_3Q0909144JH1_5063.odx",
+   "bytes": 940687,
+   "sha256": "d5ba64c7683d0861466ad7a94bee0d0131b63134c1cd30dfcb43c203032a90d2",
+   "odx": {
+    "bloecke": [
+     {
+      "datablock": "DB_0ERASEDATA",
+      "flashdata": "EMEM_3Q0909144JH15063.FD_0ERASEDATA",
+      "start": "07",
+      "groesse_unkomprimiert": "01"
+     },
+     {
+      "datablock": "DB_0DATA",
+      "flashdata": "EMEM_3Q0909144JH15063.FD_0DATA",
+      "start": "07",
+      "groesse_unkomprimiert": "462848"
+     }
+    ],
+    "idents": [],
+    "sessions": [
+     {
+      "id": "EMEM_3Q0909144JH15063.SES_3Q0909144JH15063",
+      "short": "SES_3Q0909144JH15063",
+      "idents": [
+       {
+        "name": "EI_VWSparePartNumbe",
+        "werte": [
+         "3Q0909144C",
+         "3Q0909144D",
+         "3Q0909144E",
+         "3Q0909144F",
+         "3Q0909144G",
+         "3Q0909144L",
+         "3Q0909144H",
+         "5Q0909144B",
+         "5Q0909144B_",
+         "5Q0909144F",
+         "5Q0909144F_",
+         "5Q0909144G",
+         "5Q0909144H",
+         "5Q0909144K",
+         "5Q0909144L",
+         "5Q0909144M",
+         "5Q0909144N",
+         "5Q0909144P",
+         "5Q0909144Q",
+         "5Q0909144R",
+         "5Q0909144S",
+         "5QD909144S",
+         "3Q0909144J",
+         "5Q0909144YA",
+         "5Q0909144YB",
+         "5Q0909144YC",
+         "5Q0909144YD",
+         "5Q0909144YE",
+         "5Q0909144YF",
+         "5Q0909144YG",
+         "5Q0909144YH",
+         "5Q0909144YI",
+         "5Q0909144YJ",
+         "5Q0909144YK",
+         "5Q0909144YL",
+         "5Q0909144YM",
+         "5Q0909144ZZ"
+        ]
+       },
+       {
+        "name": "EI_VWAppliSoftwVersiNumbe",
+        "werte": [
+         "A999",
+         "P054",
+         "X027",
+         "P061",
+         "X028",
+         "P071",
+         "X029",
+         "P081",
+         "P082",
+         "P083",
+         "P084",
+         "P085",
+         "X030",
+         "P091",
+         "P092",
+         "P093",
+         "P094",
+         "P095",
+         "P096",
+         "X031",
+         "X032",
+         "P111",
+         "P112",
+         "P113",
+         "P114",
+         "P121",
+         "X034",
+         "P131",
+         "P132",
+         "1011",
+         "P141",
+         "P151",
+         "P708",
+         "X046",
+         "X047",
+         "X048",
+         "X049",
+         "1061",
+         "P180",
+         "P185",
+         "1063",
+         "5063"
+        ]
+       },
+       {
+        "name": "EI_VWECUHardwVersiNumbe",
+        "werte": [
+         "H12",
+         "H13",
+         "H16",
+         "H18",
+         "H19",
+         "119"
+        ]
+       },
+       {
+        "name": "EI_VWECUHardwNumbe",
+        "werte": [
+         "5Q0909144",
+         "5Q0909145"
+        ]
+       }
+      ]
+     }
+    ],
+    "flashdata": [
+     {
+      "name": "FD_0ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_0DATA",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_0DATA.bin",
+      "bytes": 462848,
+      "sha256": "fc9a02378dab334a3ebfa472623fb1e2727dc4eaae8eae07ea7b576398535f3b"
+     }
+    ]
+   }
+  }
+ ]
+}

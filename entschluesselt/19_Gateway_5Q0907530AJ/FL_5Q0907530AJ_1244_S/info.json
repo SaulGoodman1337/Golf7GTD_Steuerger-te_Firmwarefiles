@@ -1,0 +1,98 @@
+{
+ "quelle": "FL_5Q0907530AJ_1244_S(1).frf",
+ "sha256_quelle": "ba0ef09d5a1442c371959168515d90bbd8d1285af1b9fac5cac330425ac6ca2f",
+ "teilenummer": "5Q0907530AJ",
+ "container": "frf-xor",
+ "inhalt": [
+  {
+   "datei": "FL_5Q0907530AJ_1244_S.odx",
+   "bytes": 1944219,
+   "sha256": "b9e102d23e0d8a075219a14d4f5bf79912364e4b3699efae84bc28d20a1ed792",
+   "odx": {
+    "bloecke": [
+     {
+      "datablock": "DB_0DRIVE",
+      "flashdata": "EMEM_5Q0907530AJ1244_S.FD_0DRIVE",
+      "start": "30",
+      "groesse_unkomprimiert": "752"
+     },
+     {
+      "datablock": "DB_0ERASEDATA",
+      "flashdata": "EMEM_5Q0907530AJ1244_S.FD_0ERASEDATA",
+      "start": "50",
+      "groesse_unkomprimiert": "966499"
+     },
+     {
+      "datablock": "DB_0DATA",
+      "flashdata": "EMEM_5Q0907530AJ1244_S.FD_0DATA",
+      "start": "50",
+      "groesse_unkomprimiert": "966499"
+     }
+    ],
+    "idents": [],
+    "sessions": [
+     {
+      "id": "EMEM_5Q0907530AJ1244_S.SES_5Q0907530AJ1244_S",
+      "short": "SES_5Q0907530AJ1244_S",
+      "idents": [
+       {
+        "name": "EI_VWECUHardwVersiNumbe",
+        "werte": [
+         "X21",
+         "X22",
+         "X23",
+         "X24",
+         "X25",
+         "X26",
+         "X27",
+         "X28",
+         "X29",
+         "X30",
+         "X31",
+         "X32",
+         "X33",
+         "X34",
+         "120",
+         "121",
+         "122",
+         "123",
+         "124",
+         "125",
+         "126",
+         "127",
+         "128"
+        ]
+       }
+      ]
+     }
+    ],
+    "flashdata": [
+     {
+      "name": "FD_0DRIVE",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_0DRIVE.bin",
+      "bytes": 752,
+      "sha256": "a562d31f54fc8d5b26b0b83c9a3155193f681868540c47cfa183b9958f7a5bae"
+     },
+     {
+      "name": "FD_0ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_0DATA",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_0DATA.bin",
+      "bytes": 966499,
+      "sha256": "48f31a97aad6b2b2673f4323234d4dce749719189ebb1a3784fed68cead04cc7"
+     }
+    ]
+   }
+  }
+ ]
+}

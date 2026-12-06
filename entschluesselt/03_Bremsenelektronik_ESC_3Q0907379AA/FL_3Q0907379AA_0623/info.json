@@ -1,0 +1,88 @@
+{
+ "quelle": "FL_3Q0907379AA_0623 (1).frf",
+ "sha256_quelle": "93276e8e73e1d5625a3208af42b04a90bbdd4a1ed5a94b9ce8000765432b6f2e",
+ "teilenummer": "3Q0907379AA",
+ "container": "frf-xor",
+ "inhalt": [
+  {
+   "datei": "FL_3Q0907379AA_0623.odx",
+   "bytes": 4064145,
+   "sha256": "df74f89e816404fd8dca0c419f87e9dff7ee5609157f0ce89fe6de3b4b937739",
+   "odx": {
+    "bloecke": [
+     {
+      "datablock": "DB_DAT1_ERASE",
+      "flashdata": "EMEM_3Q0907379AA_0623.FD_1_ERASE",
+      "start": "30",
+      "groesse_unkomprimiert": "01"
+     },
+     {
+      "datablock": "DB_DAT1",
+      "flashdata": "EMEM_3Q0907379AA_0623.FD_1",
+      "start": "30",
+      "groesse_unkomprimiert": "4444"
+     },
+     {
+      "datablock": "DB_DAT2_ERASE",
+      "flashdata": "EMEM_3Q0907379AA_0623.FD_2_ERASE",
+      "start": "50",
+      "groesse_unkomprimiert": "01"
+     },
+     {
+      "datablock": "DB_DAT2",
+      "flashdata": "EMEM_3Q0907379AA_0623.FD_2",
+      "start": "50",
+      "groesse_unkomprimiert": "2024526"
+     }
+    ],
+    "idents": [],
+    "sessions": [
+     {
+      "id": "EMEM_3Q0907379AA_0623.SES_3Q0907379AA_0623",
+      "short": "SES_3Q0907379AA_0623",
+      "idents": [
+       {
+        "name": "EI_VWSparePartNumbe",
+        "werte": [
+         "3Q0907379AA"
+        ]
+       }
+      ]
+     }
+    ],
+    "flashdata": [
+     {
+      "name": "FD_1_ERASE",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_1",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_1.bin",
+      "bytes": 4444,
+      "sha256": "2a8a3d119deeb01ca13a4571039686515c558fa8cf6dc1fa26df368e68ad0e44"
+     },
+     {
+      "name": "FD_2_ERASE",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_2",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_2.bin",
+      "bytes": 2024526,
+      "sha256": "b9f2d00848a8444fe0977430a0047450699796ffd47bd2b1396171a27eae53f3"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "quelle": "FL_3Q0909144JH7_5063.frf",
+ "sha256_quelle": "a35f856e9e51136a926b2b473c4db260c7231404ef3ade4fef109e1a4c1e65e2",
+ "teilenummer": "3Q0909144JH7",
+ "container": "frf-xor",
+ "inhalt": [
+  {
+   "datei": "FL_3Q0909144JH7_5063.odx",
+   "bytes": 61276,
+   "sha256": "989bb74fa3a2a0fe84029a25b9825b3729397f8f1294d9f565fb41eeff2e83c6",
+   "odx": {
+    "bloecke": [
+     {
+      "datablock": "DB_0ERASEDATA",
+      "flashdata": "EMEM_3Q0909144HH75061.FD_0ERASEDATA",
+      "start": "02",
+      "groesse_unkomprimiert": "01"
+     },
+     {
+      "datablock": "DB_0DATA",
+      "flashdata": "EMEM_3Q0909144HH75061.FD_0DATA",
+      "start": "02",
+      "groesse_unkomprimiert": "24576"
+     }
+    ],
+    "idents": [],
+    "sessions": [
+     {
+      "id": "EMEM_3Q0909144JH75063.SES_3Q0909144JH75063",
+      "short": "SES_3Q0909144JH75063",
+      "idents": [
+       {
+        "name": "EI_VWSparePartNumbe",
+        "werte": [
+         "5Q0909144YM",
+         "5Q0909144R",
+         "3Q0909144H"
+        ]
+       },
+       {
+        "name": "EI_VWAppliSoftwVersiNumbe",
+        "werte": [
+         "A999",
+         "P054",
+         "X027",
+         "P061",
+         "X028",
+         "P071",
+         "X029",
+         "P081",
+         "P082",
+         "P083",
+         "P084",
+         "P085",
+         "X030",
+         "P091",
+         "P092",
+         "P093",
+         "P094",
+         "P095",
+         "P096",
+         "X031",
+         "X032",
+         "P111",
+         "P112",
+         "P113",
+         "P114",
+         "P121",
+         "X034",
+         "P131",
+         "P132",
+         "1011",
+         "P141",
+         "P151",
+         "P708",
+         "X046",
+         "X047",
+         "X048",
+         "X049",
+         "X049",
+         "1061",
+         "5061"
+        ]
+       },
+       {
+        "name": "EI_VWECUHardwVersiNumbe",
+        "werte": [
+         "H12",
+         "H13",
+         "H16",
+         "H18",
+         "H19",
+         "119"
+        ]
+       },
+       {
+        "name": "EI_VWECUHardwNumbe",
+        "werte": [
+         "5Q0909144",
+         "5Q0909145"
+        ]
+       }
+      ]
+     }
+    ],
+    "flashdata": [
+     {
+      "name": "FD_0ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_0DATA",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_0DATA.bin",
+      "bytes": 24576,
+      "sha256": "10c11c159565aeff7750a8c4ebe67b2ef25e44e1ce599dbec54c42a85bbbf64a"
+     }
+    ]
+   }
+  }
+ ]
+}

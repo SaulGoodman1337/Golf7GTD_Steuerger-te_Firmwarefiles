@@ -1,0 +1,96 @@
+{
+ "quelle": "FL_0D9300042N_5006_OTTL_sw.frf",
+ "sha256_quelle": "eebf7a3666338b469a3b2868e44dff78518a3c7017537f45c0a27f5d9f3b08a5",
+ "teilenummer": "0D9300042N",
+ "container": "frf-xor",
+ "inhalt": [
+  {
+   "datei": "FL_0D9300042N_5006_OTTL_sw.odx",
+   "bytes": 810141,
+   "sha256": "4c924fa09d1536b85c63c0bafff20d99186b7e558052ddcda8f26fcb2646fe56",
+   "odx": {
+    "bloecke": [
+     {
+      "datablock": "DB_2",
+      "flashdata": "EMEM_0D9300042N_5006_OTTL_sw.FD_2",
+      "start": "30",
+      "groesse_unkomprimiert": "2062"
+     },
+     {
+      "datablock": "DB_3ERASE",
+      "flashdata": "EMEM_0D9300042N_5006_OTTL_sw.FD_3ERASE",
+      "start": "50",
+      "groesse_unkomprimiert": "1245184"
+     },
+     {
+      "datablock": "DB_3",
+      "flashdata": "EMEM_0D9300042N_5006_OTTL_sw.FD_3",
+      "start": "50",
+      "groesse_unkomprimiert": "1245184"
+     },
+     {
+      "datablock": "DB_4ERASE",
+      "flashdata": "EMEM_0D9300042N_5006_OTTL_sw.FD_4ERASE",
+      "start": "51",
+      "groesse_unkomprimiert": "131072"
+     },
+     {
+      "datablock": "DB_4",
+      "flashdata": "EMEM_0D9300042N_5006_OTTL_sw.FD_4",
+      "start": "51",
+      "groesse_unkomprimiert": "131072"
+     }
+    ],
+    "idents": [],
+    "sessions": [
+     {
+      "id": "EMEM_0D9300042N_5006_OTTL_sw.SES_0D9300042N_5006_OTTL_sw",
+      "short": "SES_0D9300042N_5006_OTTL_sw",
+      "idents": []
+     }
+    ],
+    "flashdata": [
+     {
+      "name": "FD_2",
+      "methode": "11",
+      "format": null,
+      "status": "entschluesselt (DQ250-MQB, VW_Flash); LZSS entpackt",
+      "datei": "FD_2.bin",
+      "bytes": 2062,
+      "sha256": "a677269bbbc73d61fc19cea8dc2c69edae7db0dedfbf5118b8f9795a3b0cff3a"
+     },
+     {
+      "name": "FD_3ERASE",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_3",
+      "methode": "11",
+      "format": null,
+      "status": "entschluesselt (DQ250-MQB, VW_Flash); LZSS entpackt",
+      "datei": "FD_3.bin",
+      "bytes": 1245184,
+      "sha256": "d5608de8d73a368e0fa20caf3082117197c3dc96d3ec3f27fe7720b4b6397b21"
+     },
+     {
+      "name": "FD_4ERASE",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_4",
+      "methode": "11",
+      "format": null,
+      "status": "entschluesselt (DQ250-MQB, VW_Flash); LZSS entpackt",
+      "datei": "FD_4.bin",
+      "bytes": 131072,
+      "sha256": "fda4ce7402ec5300ba29ca87894124f442aa8fc63b6e102e44f9da0629069679"
+     }
+    ]
+   }
+  }
+ ]
+}

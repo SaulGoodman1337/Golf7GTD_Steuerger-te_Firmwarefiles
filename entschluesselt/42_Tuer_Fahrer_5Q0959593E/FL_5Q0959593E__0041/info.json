@@ -1,0 +1,76 @@
+{
+ "quelle": "FL_5Q0959593E__0041(1).frf",
+ "sha256_quelle": "b3c70504a4ee5780b4ddb2d76363ab2ec99f09298a5c4c5ac5f17a41142aac66",
+ "teilenummer": "5Q0959593E",
+ "container": "frf-xor",
+ "inhalt": [
+  {
+   "datei": "FL_5Q0959593E__0041.odx",
+   "bytes": 484540,
+   "sha256": "c45c08bf42def379200088fb902b549828a9ee1d497af93bf57e2b0288f692ae",
+   "odx": {
+    "bloecke": [
+     {
+      "datablock": "DB_0DRIVE",
+      "flashdata": "EMEM_5Q0959593E0041.FD_0DRIVE",
+      "start": "30",
+      "groesse_unkomprimiert": "2640"
+     },
+     {
+      "datablock": "DB_0ERASEDATA",
+      "flashdata": "EMEM_5Q0959593E0041.FD_0ERASEDATA",
+      "start": "50",
+      "groesse_unkomprimiert": "235520"
+     },
+     {
+      "datablock": "DB_0DATA",
+      "flashdata": "EMEM_5Q0959593E0041.FD_0DATA",
+      "start": "50",
+      "groesse_unkomprimiert": "235520"
+     }
+    ],
+    "idents": [],
+    "sessions": [
+     {
+      "id": "EMEM_5Q0959593E0041.SES_5Q0959593E0041",
+      "short": "SES_5Q0959593E0041",
+      "idents": [
+       {
+        "name": "EI_VWSparePartNumbe",
+        "werte": [
+         "5Q0959593B"
+        ]
+       }
+      ]
+     }
+    ],
+    "flashdata": [
+     {
+      "name": "FD_0DRIVE",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_0DRIVE.bin",
+      "bytes": 2640,
+      "sha256": "8e710988eb9481c29febdad700bdc47828ca61c7e2fb3a4081db0b2a0795f1e9"
+     },
+     {
+      "name": "FD_0ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_0DATA",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_0DATA.bin",
+      "bytes": 235520,
+      "sha256": "79c3865741ef94829ee640308fe611f30c2f302b088d01389a5d3aad912d05c8"
+     }
+    ]
+   }
+  }
+ ]
+}

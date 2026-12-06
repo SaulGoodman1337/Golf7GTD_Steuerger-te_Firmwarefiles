@@ -1,0 +1,105 @@
+{
+ "quelle": "FL_04L906026BS_7611__V001 (1).frf",
+ "sha256_quelle": "043d5dd6f13e52effbafd904151583c7bc06ef27aaf6dc022a44630a4f5ca923",
+ "teilenummer": "04L906026BS",
+ "container": "frf-xor",
+ "inhalt": [
+  {
+   "datei": "FL_04L906026BS_7611__V001.odx",
+   "bytes": 4508221,
+   "sha256": "f8c93b226a8f4b20694ceb8cd0c79fce682ef0da087ec251564c53436f4ee051",
+   "odx": {
+    "bloecke": [
+     {
+      "datablock": "DB_01FLASHDATA",
+      "flashdata": "EMEM_04L906026BS_7611__V001.FD_01FLASHDATA",
+      "start": "01",
+      "groesse_unkomprimiert": "98048"
+     },
+     {
+      "datablock": "DB_02FLASHDATA",
+      "flashdata": "EMEM_04L906026BS_7611__V001.FD_02FLASHDATA",
+      "start": "02",
+      "groesse_unkomprimiert": "1966080"
+     },
+     {
+      "datablock": "DB_03FLASHDATA",
+      "flashdata": "EMEM_04L906026BS_7611__V001.FD_03FLASHDATA",
+      "start": "03",
+      "groesse_unkomprimiert": "65536"
+     },
+     {
+      "datablock": "DB_04FLASHDATA",
+      "flashdata": "EMEM_04L906026BS_7611__V001.FD_04FLASHDATA",
+      "start": "04",
+      "groesse_unkomprimiert": "950272"
+     },
+     {
+      "datablock": "DB_05FLASHDATA",
+      "flashdata": "EMEM_04L906026BS_7611__V001.FD_05FLASHDATA",
+      "start": "05",
+      "groesse_unkomprimiert": "1036032"
+     }
+    ],
+    "idents": [],
+    "sessions": [
+     {
+      "id": "EMEM_04L906026BS_7611__V001.SES_04L906026BS_7611__V001",
+      "short": "SES_04L906026BS_7611__V001",
+      "idents": [
+       {
+        "name": "EI_VWSparePartNumbe",
+        "werte": [
+         "04L906026BS",
+         "04L907309R"
+        ]
+       }
+      ]
+     }
+    ],
+    "flashdata": [
+     {
+      "name": "FD_01FLASHDATA",
+      "methode": "AA",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode AA, kein bekanntes Verfahren)",
+      "sha256_roh": "681a3c3b3ee131d9e3142acd9c183161e0118704bdc8193c19654359f123dd9c",
+      "bytes_roh": 51584
+     },
+     {
+      "name": "FD_02FLASHDATA",
+      "methode": "AA",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode AA, kein bekanntes Verfahren)",
+      "sha256_roh": "2ca36aa51f540e58e870f351f5335ebcd2654872ccc7c4375eafcabd55722c5a",
+      "bytes_roh": 1300432
+     },
+     {
+      "name": "FD_03FLASHDATA",
+      "methode": "AA",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode AA, kein bekanntes Verfahren)",
+      "sha256_roh": "5c10cd3f6dd7d39ce8a25fbd66889c50b930d0a5f77ab53ed19553c2576fa173",
+      "bytes_roh": 22208
+     },
+     {
+      "name": "FD_04FLASHDATA",
+      "methode": "AA",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode AA, kein bekanntes Verfahren)",
+      "sha256_roh": "05c336caac756140c031d9157e620dd7865d8eab8636cb7587b5b4a8f8eb5ee1",
+      "bytes_roh": 535344
+     },
+     {
+      "name": "FD_05FLASHDATA",
+      "methode": "AA",
+      "format": null,
+      "status": "VERSCHLUESSELT (Methode AA, kein bekanntes Verfahren)",
+      "sha256_roh": "c6b93730e70928fc931b466ef5c5d30e2886aaa68f34704243226268b3fc093c",
+      "bytes_roh": 334016
+     }
+    ]
+   }
+  }
+ ]
+}

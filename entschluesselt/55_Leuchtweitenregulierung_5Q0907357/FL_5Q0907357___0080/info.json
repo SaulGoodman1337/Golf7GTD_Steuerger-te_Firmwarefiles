@@ -1,0 +1,123 @@
+{
+ "quelle": "FL_5Q0907357___0080.frf",
+ "sha256_quelle": "4d9827ff51df566123e86e89ead18f36e47cd6c0bfa5d161c0d1c40be0145c01",
+ "teilenummer": "5Q0907357",
+ "container": "frf-xor",
+ "inhalt": [
+  {
+   "datei": "FL_5Q0907357___0080.odx",
+   "bytes": 543618,
+   "sha256": "be8264e117275838488701da0ea310b330035e36b70763478d88a86c58bef13a",
+   "odx": {
+    "bloecke": [
+     {
+      "datablock": "DB_1ERASE",
+      "flashdata": "EMEM_5Q09073570080.FD_1ERASE",
+      "start": "01",
+      "groesse_unkomprimiert": "1"
+     },
+     {
+      "datablock": "DB_1",
+      "flashdata": "EMEM_5Q09073570080.FD_1",
+      "start": "01",
+      "groesse_unkomprimiert": "32768"
+     },
+     {
+      "datablock": "DB_2ERASE",
+      "flashdata": "EMEM_5Q09073570080.FD_2ERASE",
+      "start": "02",
+      "groesse_unkomprimiert": "1"
+     },
+     {
+      "datablock": "DB_2",
+      "flashdata": "EMEM_5Q09073570080.FD_2",
+      "start": "02",
+      "groesse_unkomprimiert": "229376"
+     },
+     {
+      "datablock": "DB_3ERASE",
+      "flashdata": "EMEM_5Q09073570080.FD_3ERASE",
+      "start": "03",
+      "groesse_unkomprimiert": "1"
+     },
+     {
+      "datablock": "DB_3",
+      "flashdata": "EMEM_5Q09073570080.FD_3",
+      "start": "03",
+      "groesse_unkomprimiert": "3936"
+     }
+    ],
+    "idents": [],
+    "sessions": [
+     {
+      "id": "EMEM_5Q09073570080.SES_5Q09073570080",
+      "short": "SES_5Q09073570080",
+      "idents": [
+       {
+        "name": "EI_VWSparePartNumbe",
+        "werte": [
+         "5Q0907357"
+        ]
+       },
+       {
+        "name": "EI_VWAppliSoftwVersiNumbe",
+        "werte": [
+         "0080",
+         "0040",
+         "XINT"
+        ]
+       }
+      ]
+     }
+    ],
+    "flashdata": [
+     {
+      "name": "FD_1ERASE",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_1",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_1.bin",
+      "bytes": 32768,
+      "sha256": "644255ef9ef9e273e2605013789d6295a827abe424679cd261ffc9c5760ee3be"
+     },
+     {
+      "name": "FD_2ERASE",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_2",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_2.bin",
+      "bytes": 229376,
+      "sha256": "1c1f90d15af6fff8e1375b091541ebdc03773151c583b1cee76c2ae1bb76a539"
+     },
+     {
+      "name": "FD_3ERASE",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_3",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_3.bin",
+      "bytes": 3936,
+      "sha256": "bd0dba2364e0978660af8a499bf84cc3e5475059a440e39e2d2089cb140f9ddf"
+     }
+    ]
+   }
+  }
+ ]
+}

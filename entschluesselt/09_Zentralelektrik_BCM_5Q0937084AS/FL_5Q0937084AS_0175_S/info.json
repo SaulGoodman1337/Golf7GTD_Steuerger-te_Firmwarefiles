@@ -1,0 +1,88 @@
+{
+ "quelle": "FL_5Q0937084AS_0175_S (1).frf",
+ "sha256_quelle": "705961132df4273e12feb0ad63b919cc0a08ed36bb5835dba2bed955caa9d29d",
+ "teilenummer": "5Q0937084AS",
+ "container": "frf-xor",
+ "inhalt": [
+  {
+   "datei": "FL_5Q0937084AS_0175_S.odx",
+   "bytes": 2139304,
+   "sha256": "be384424bba94f4dba96ef51f98d81203c3090567b275a7c8ae79f6fcc7e94c2",
+   "odx": {
+    "bloecke": [
+     {
+      "datablock": "DB_0ERASEDATA",
+      "flashdata": "EMEM_5Q0937084AS0175_S.FD_0ERASEDATA",
+      "start": "01",
+      "groesse_unkomprimiert": "999408"
+     },
+     {
+      "datablock": "DB_0DATA",
+      "flashdata": "EMEM_5Q0937084AS0175_S.FD_0DATA",
+      "start": "C010",
+      "groesse_unkomprimiert": "999408"
+     },
+     {
+      "datablock": "DB_1ERASEDATA",
+      "flashdata": "EMEM_5Q0937084AS0175_S.FD_1ERASEDATA",
+      "start": "02",
+      "groesse_unkomprimiert": "65536"
+     },
+     {
+      "datablock": "DB_1DATA",
+      "flashdata": "EMEM_5Q0937084AS0175_S.FD_1DATA",
+      "start": "800000",
+      "groesse_unkomprimiert": "65536"
+     }
+    ],
+    "idents": [],
+    "sessions": [
+     {
+      "id": "EMEM_5Q0937084AS0175_S.SES_5Q0937084AS0175_S",
+      "short": "SES_5Q0937084AS0175_S",
+      "idents": [
+       {
+        "name": "EI_VWECUHardwNumbe",
+        "werte": [
+         "5Q0937084AN"
+        ]
+       }
+      ]
+     }
+    ],
+    "flashdata": [
+     {
+      "name": "FD_0ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_0DATA",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_0DATA.bin",
+      "bytes": 999408,
+      "sha256": "a61db88280adf5ca6d5421abecd646400f0b1069ad16549b6cf032b0f2c931a6"
+     },
+     {
+      "name": "FD_1ERASEDATA",
+      "methode": "00",
+      "format": null,
+      "status": "Loeschblock ohne Daten"
+     },
+     {
+      "name": "FD_1DATA",
+      "methode": "00",
+      "format": null,
+      "status": "Klartext (weder verschluesselt noch komprimiert)",
+      "datei": "FD_1DATA.bin",
+      "bytes": 65536,
+      "sha256": "0bda4d7af8d88abc81eda7554eb2e8603d670ec581335dcd7e56f21ff6a3f525"
+     }
+    ]
+   }
+  }
+ ]
+}
