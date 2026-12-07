@@ -20,6 +20,7 @@ Dieses Repository gehört zum Projekt [DelphiMIB2_AppConnectPlus](https://github
 | `entschluesselt/<Adresse>_<Gerät>/<Datei>/` | Ergebnis je eindeutigem ODX-Inhalt: entschlüsselte ODX-Datei, die Flash-Blöcke `FD_*.bin` und `info.json` (Kennungen, Blockadressen, Methode, SHA-256). |
 | `datensaetze/` | Parametrier-Datensätze (VAS `GetParametrizeData`-XML) für im Auto verbaute Teilenummern. |
 | `werkzeuge/frf_extract.py` | Das hier verwendete Entpack-Skript. |
+| `werkzeuge/schluessel_test.py`, `werkzeuge/oeffentliche_aes_schluessel.txt` | Test aller öffentlich bekannten AES-Schlüssel gegen die verschlüsselten Blöcke. |
 | `SHA256SUMS` | Prüfsummen aller Dateien (`sha256sum -c SHA256SUMS`). |
 
 ## Verbaute Steuergeräte (VCDS-Autoscan 23.11.2026)
@@ -88,6 +89,25 @@ Ausgeführt mit `werkzeuge/frf_extract.py` (setzt einen Klon von VW_Flash und `p
 | 42 / 52 Türen | FL_5Q0959593E / 5Q0959592E 0041, 0042 | 2 von 2 | Klartext |
 | 44 Lenkhilfe | FL_3Q0909144JH1/JH2/JH7_5063 | je 1 von 1 | Klartext |
 | 55 LWR | FL_5Q0907357___0080 | 3 von 3 | Klartext |
+
+### Nachsuche Motor und Kombi (07.12.2026)
+
+Geprüft wurde, ob ein öffentliches Verfahren die Methoden `AA` (Motor) und `11`/`01` (Kombi) öffnet. Ergebnis: nein.
+
+- [TheFlashBold/VW_Flash](https://github.com/TheFlashBold/VW_Flash) (Fork mit Modulen `edc17c64`, `edc17`, `dq500`, `eps_mqb`, `gateway_mqb` u. a.)
+  kann EDC17C64-Blöcke nur mit Methode **`A1`** öffnen (LZSS10 + wiederholtes XOR mit dem bekannten Schlüssel `BiWbBuD101`).
+  Unsere Motordatei 04L906026BS 7611 nutzt **`AA`**. Das XOR mit `BiWbBuD101` ergibt weiter Entropie 8,0 und keinen Klartext.
+- Methode `AA` bedeutet bei VAG in der Regel LZSS + **AES-128** mit steuergerätespezifischem Schlüssel und IV
+  (VW_Flash-Issue [#108](https://github.com/bri3d/VW_Flash/issues/108); im Fork als AES-128-CBC beim DQ500 dokumentiert).
+  Passend dazu sind alle Motor- und Kombiblöcke ein Vielfaches von 16 Byte.
+- Alle 14 in VW_Flash und dem Fork veröffentlichten AES-Schlüssel und IVs (`werkzeuge/oeffentliche_aes_schluessel.txt`)
+  wurden in CBC (jede Schlüssel/IV-Kombination) und ECB gegen Motor-FD_02, Kombi-FD_7DATA und Kombi-FD_1DRIVER getestet
+  (`werkzeuge/schluessel_test.py`). Kein Treffer: Entropie bleibt bei 7,98 bis 8,0.
+- Der Schlüssel steckt im Bootloader des jeweiligen Steuergeräts. Andere Projekte holen ihn aus einem Bootloader-Auslesen
+  (z. B. [dspl1236/vag-tcu-tools PR #6](https://github.com/dspl1236/vag-tcu-tools/pull/6), Schlüssel-Import für ZF-„AA“-Getriebe).
+  Für die Entschlüsselung bräuchte es also ein Auslesen von Motorsteuergerät bzw. Kombi (Bench-/Bootmodus) und darin die AES-Konstanten.
+- Kommerzielle bzw. Online-„FRF to BIN“-Konverter versprechen das, nennen aber kein Verfahren und erfordern das Hochladen der Datei.
+  Nicht genutzt.
 
 ### Hinweise zur Zuordnung
 
